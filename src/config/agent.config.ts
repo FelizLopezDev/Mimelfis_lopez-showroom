@@ -22,17 +22,17 @@ export interface AgentConfig {
 }
 
 /**
- * Configura aquí la identidad del agente inmobiliario.
+ * Perfil oficial del Showroom — Mimelfis López.
  */
 export const agentConfig: AgentConfig = {
-  name: 'Nombre del Asesor',
-  agency: 'Tu Inmobiliaria',
-  role: 'Asesor Inmobiliario',
-  whatsappNumber: '',
-  avatarUrl: '',
-  bio: 'Especialista en propiedades residenciales con recorridos interactivos en 3D.',
+  name: 'Mimelfis López',
+  agency: 'Asesoría Inmobiliaria',
+  role: 'Asesora Inmobiliaria',
+  whatsappNumber: '18299247540',
+  avatarUrl: '/mimelfis-lopez.jpg',
+  bio: 'Especialista en propiedades residenciales en Prado Oriental, San Isidro y Santo Domingo Este con recorridos interactivos en 3D.',
   instagram: '',
-  zone: 'Ciudad · Zona Principal',
+  zone: 'Prado Oriental, San Isidro (Santo Domingo Este)',
   accentColor: '#FF5A1F',
 };
 

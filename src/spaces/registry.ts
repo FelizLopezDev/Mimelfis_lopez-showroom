@@ -1,4 +1,5 @@
 import type { ComponentType } from 'react';
+import { CasaPradoOrientalViewer } from './casa-prado-oriental/CasaPradoOrientalViewer';
 import { DemoSpaceViewer } from './demo-space/DemoSpaceViewer';
 
 export type SpaceNavMode = 'ready' | 'walking';
@@ -22,6 +23,7 @@ export interface SpaceViewerProps {
  *    `src/config/properties.config.ts`.
  */
 export const SPACE_REGISTRY: Record<string, ComponentType<SpaceViewerProps>> = {
+  'casa-prado-oriental': CasaPradoOrientalViewer,
   'demo-space': DemoSpaceViewer,
 };
 
